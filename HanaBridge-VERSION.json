@@ -1,12 +1,12 @@
 {
-  "name": "TW-JP Bridge — PDF ingestion and sample documents",
+  "name": "TW-JP Bridge final tested source",
   "date": "2026-12-04",
   "entry_points": {
     "deals": "/",
-    "portfolio": "/portfolio.html"
+    "portfolio": "/portfolio.html",
+    "explore": "/explore.html"
   },
   "bank_connection": "simulated only",
-  "pdf": "text PDFs only; no OCR",
   "files_sha256": {
     ".env.example": "cba5384f9a02bc3f763e9bea7c5d6f158b68ac8b12386910d3a6cff9de71d94d",
     ".gitignore": "8c45ce1c2bd8836b2614348132e0d5337dc3524c46947f7d255c75ee5401a9d3",
@@ -22,7 +22,7 @@
     "pdf_documents.py": "24dea8459adc0b321dfc92cb3fcf7183cc201d719a1c0b8913254676e145959d",
     "web/order.js": "db8ca472ca9539641c7ba2729cd8d86604152d5510a19129a3e08b41226f0a1a",
     "web/events.js": "c91ad17bc828bd9c462032ec035614971a9cbf74d850af588d5bab694fab59be",
-    "web/index.html": "8853ac737444dc0317d83b115301bb5244b1732d94e1b2922a57c7ad2354c85e",
+    "web/index.html": "bbd19deebbe6decb9665caba29dd921dd8da1a638e29280b846fb1a0d385e55d",
     "web/order.css": "b68c05af4544eb751fe95df2d9f8f15307d69e47850264999cefcdd10e90952a",
     "web/portfolio-import.js": "82b42f94edd608ac6db926927f6ed8c2d56d1aad2e0d2518ff5bf6e726d7a7be",
     "web/first-order.html": "3d9c04f0f2bd26e83ba1727d545a62ad58f755631019f3ec9e9bfc1018ca5782",
@@ -31,7 +31,8 @@
     "web/portfolio.js": "7d50f694b5333c3b97393c92d652b7195444b1a656880bae2df82f7567cb8a3a",
     "web/portfolio.css": "363e849f294fd46fa22edf436b4af81e1d953a72380b2869aacbeb42d8c59408",
     "web/app.js": "3bb19d0de3cebc253757c1bf743ce55ac8085fb1f1672082dd8990743090575b",
-    "web/portfolio.html": "5918bb86b2a1785e5d613e1c72b290d0b32741460524d1a1c70da70b482a1666",
+    "web/explore.html": "c82766cc07658492b75b461a92a4dd7158d96c7944a9e3b00ed6a7bba6782c0e",
+    "web/portfolio.html": "b09e2b262b54d94d144d3169dec560c4e2e016d4914ca457528db10d35372367",
     "web/bridge/index.html": "3d9c04f0f2bd26e83ba1727d545a62ad58f755631019f3ec9e9bfc1018ca5782",
     "web/bridge/style.css": "019b7fae9986a3ba6ba5eb60d45f19eb2addf08ac94bc541f3f07c42e84c92e3",
     "web/bridge/app.js": "b68f040b5114b209885803319b8d2fe8287ae735fb19f7a0367cad37b5f01da3",
@@ -39,6 +40,8 @@
     "web/samples/portfolio-orders.json": "a37be8ef79cf0b2d94b1a6f81b134e6608c7f7764e58ce9e82086bf139212076",
     "web/samples/portfolio-orders.csv": "c8eba855128b6ed57ecc149878a6ad31fee663878cfaac13965c02e4d72d4978",
     "web/samples/japan-order-and-cost.pdf": "b94ccc8d440997faaf82c512bae8731820bbcf107c87c896095d065d7d2b8f74",
+    "web/assets/theme-consulting.css": "6ca7fb8739b94ce478a6e91a416b68fcccbd5fc4f9d0c5a889e8bb9cb019d023",
+    "web/assets/theme-consulting.js": "469fbdcca7408352636e9f7d87dec4fb890b953bafcc7f4eb406f896f3d29f04",
     "web/assets/README.md": "bacb303f5dc7c1b6f607b77cc3aba4e7c27cdf0d4c2a0011d6432dcd9bdb7d18",
     "web/assets/hua-nan-bank-logo.png": "e3d91457c7312bea7d1faba48f262a68a9db436400d9315768d668d4b2cf843b",
     "tests/test_finance.py": "913fd0fda06bbfe4a73ed8e55f8a95539f06f3015d53871a5c403a23f5fef8c7",
