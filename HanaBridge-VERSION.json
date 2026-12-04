@@ -1,0 +1,43 @@
+{
+  "name": "HanaBridge — FirstDeal + Portfolio",
+  "date": "2026-12-04",
+  "entry_points": {
+    "first_deal": "/bridge/",
+    "portfolio": "/portfolio.html",
+    "legacy_fx": "/"
+  },
+  "files_sha256": {
+    ".env.example": "cba5384f9a02bc3f763e9bea7c5d6f158b68ac8b12386910d3a6cff9de71d94d",
+    ".gitignore": "8c45ce1c2bd8836b2614348132e0d5337dc3524c46947f7d255c75ee5401a9d3",
+    "README.md": "3ddd5049f7becc94b50d3e69cd994c8d56e54327a8a7456681ea84f1c0f25b57",
+    "app.py": "66e3fa8925bf35b7e5ed6311efa52d0ee43a0583cc1f01eccf42cffb904d21c7",
+    "bedrock_smoke.py": "a39f56a0f02c0f9e211d9bcdcaa84c242b8aad9db0c57757f4561bfb28b85af1",
+    "bridge.py": "04c1d7bbc5e8275008818640b2a46ea976c4e3f6cb28eb104575daa39469a5bb",
+    "events.py": "599fe518b6e09d5eb0f2eeb5bac34987057967a91d1bd4f3f15bac64d7d81620",
+    "finance.py": "eacde5df91400287332e2918652db6729e843732f2d74f151429f1a247543946",
+    "orders.py": "a0c8e467ac71ecac9941aeb61353ab93288f8a97e659b53c54436caf07c57b03",
+    "portfolio.py": "170966bd871909735e08f553bb39a7c16f53fcec632ce87132ff8ec0b67f0243",
+    "requirements.txt": "89255dea79a202bc5864a9e9277a65b8e1087eb599b64fc1ab9c63eab24d1d91",
+    "tests/test_bridge.py": "73875985fe1a123aff3e1ee29b52f17c4e57a87e5d2fbcde1a39e5aa1c398967",
+    "tests/test_bridge_model.cjs": "cb3acbe01436b2dbbbdf095d9f0779258614e0937fe811d895162af8b00833f9",
+    "tests/test_events.py": "694d0ef661bbe80c1de7a1085519945357fe2b3ca826efdce256c70380d2f07c",
+    "tests/test_finance.py": "913fd0fda06bbfe4a73ed8e55f8a95539f06f3015d53871a5c403a23f5fef8c7",
+    "tests/test_orders.py": "ec6395a5caa3fe5bdd4063a2cde61a7b69d80c2f556cc978e594632f7ef44dc8",
+    "tests/test_portfolio.py": "5bb2099137900510756bae68a84de3a23a866464de786156ec1b17fce93552b7",
+    "web/app.js": "f1c470cb3fce63e3083ded23a73f5558bb59282f61e328a51c20bdfc554695d1",
+    "web/bridge/app.js": "9035f8050e6405d7d10b92d4d5260a1e598177c12d7fe2ae855da102fae7e5a7",
+    "web/bridge/index.html": "0a236b56beb0c44f37c04856b86030aa6d9d8fd9de316df91df1425fe977e106",
+    "web/bridge/style.css": "046b18d932f7c464af4e9b398e5aab6404a78ef97351ff08d38db8b17324d141",
+    "web/events.js": "19c016e75f6d8234c7e76be3546a892c726a2a0e1ac19c6aad1a8bf271937abb",
+    "web/first-order.html": "40212d128aaaf1df44679dccc8cea6652ea28330ad70836464eef437893ea9ff",
+    "web/index.html": "0d0f4c9a7c85ddf20e21c51cc801c3bc910740f992d61e698f359b875d57679f",
+    "web/order.css": "b68c05af4544eb751fe95df2d9f8f15307d69e47850264999cefcdd10e90952a",
+    "web/order.js": "f69f14ec7cbd6405f45f957fb05a3803928a87d903bd62ba2b7b52599c74e33f",
+    "web/portfolio.css": "363e849f294fd46fa22edf436b4af81e1d953a72380b2869aacbeb42d8c59408",
+    "web/portfolio.html": "526e185044c151670943da6dad0911fd9d5979dd4f228fd593ddcff11ae86974",
+    "web/portfolio.js": "cd1c6d32626e5810206df46b31fb9c96537a019f7f7ac035fd74b3447cd39305",
+    "web/style.css": "d716762ba18f532e74aba7a405377601c627326bec1e4bfc463b9175dac936a7"
+  },
+  "bank_connection": "simulated only",
+  "live_ai": "requires valid Workshop credentials in launching terminal"
+}
